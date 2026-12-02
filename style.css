@@ -24,3 +24,19 @@
     max-height: none !important;
     object-fit: fill !important;
 }
+
+
+/* 메인 메뉴 버튼 최종 크기 통일 */
+#game #screen .menu button.imagebtn {
+    width: 41cqw !important;
+    height: 8.2cqw !important;
+    min-height: 8.2cqw !important;
+    max-height: 8.2cqw !important;
+}
+
+#game #screen .menu button.imagebtn img,
+#game #screen .menu button.imagebtn:nth-child(-n+3) img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: fill !important;
+}
