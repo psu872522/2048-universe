@@ -1,0 +1,16 @@
+PASS: two distinct initial tiles
+PASS: four equal tiles merge twice, direction 0
+PASS: four equal tiles merge twice, direction 1
+PASS: four equal tiles merge twice, direction 2
+PASS: four equal tiles merge twice, direction 3
+PASS: no double merge
+PASS: gap compression
+PASS: invalid move does not spawn or decrement
+PASS: game over
+PASS: adjacent equal prevents game over
+PASS: challenge limit 1
+PASS: challenge limit 2
+PASS: challenge limit 3
+PASS: classic unlimited
+PASS: infinite mode
+15 engine tests passed.

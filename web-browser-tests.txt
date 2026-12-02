@@ -1,0 +1,1 @@
+Browser UI verification not completed: Chromium blocked both local file and localhost navigation (ERR_BLOCKED_BY_ADMINISTRATOR). Manual verification in Chrome/Edge is required.

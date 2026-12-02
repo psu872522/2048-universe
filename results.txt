@@ -1,0 +1,37 @@
+PASS: two distinct initial tiles
+PASS: four equal tiles merge twice, direction 0
+PASS: four equal tiles merge twice, direction 1
+PASS: four equal tiles merge twice, direction 2
+PASS: four equal tiles merge twice, direction 3
+PASS: no double merge
+PASS: gap compression
+PASS: invalid move does not spawn
+PASS: game over
+PASS: infinite mode
+PASS: classic unlimited
+PASS: difficulty 1
+PASS: invalid move unchanged 1
+PASS: limit exhausted 1
+PASS: difficulty 2
+PASS: invalid move unchanged 2
+PASS: limit exhausted 2
+PASS: difficulty 3
+PASS: invalid move unchanged 3
+PASS: limit exhausted 3
+PASS: challenge save and resume
+PASS: legacy challenge resume
+PASS: legacy board and score
+PASS: legacy records and number setting
+PASS: obsolete settings removed on save
+PASS: legacy reader compatible with new file
+PASS: invalid tile rejected without bit operations
+PASS: main menu buttons loaded
+PASS: settings has exactly one checkbox
+PASS: only number display remains
+PASS: number visibility setting saved
+PASS: challenge menu starts normal game
+PASS: direction binding merges and decrements
+PASS: home and resume preserve challenge state
+PASS: cancel restart preserves game
+PASS: game over popup opens and home closes it
+PASS: collection and record dialogs open and close
