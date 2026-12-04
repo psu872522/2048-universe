@@ -49,40 +49,8 @@
 @keyframes javaMerge{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
 .demo-note{margin:20px 0 0;padding:16px 20px;border-left:3px solid #a48acb;background:#f6f3fa;border-radius:8px;color:#534665}.demo-note p{margin:6px 0 10px}.demo-note a{font-weight:600}
 
-/* Web game layout: reserve separate space for the board and touch controls. */
-#game #screen .board {
-    left: 50%;
-    transform: translateX(-50%);
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-template-rows: repeat(4, minmax(0, 1fr));
-}
-#game #screen:has(.arrows) .board {
-    width: 76cqw;
-    height: 76cqw;
-}
-#game #screen .arrows {
-    position: absolute;
-    top: 108.5cqw;
-    left: 0;
-    width: 100%;
-    height: 7.05cqw;
-    margin: 0;
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: center;
-    align-items: center;
-    gap: 1.31cqw;
-}
-#game #screen .arrows .jelly { flex: none; }
+
+/* Java v0.6: keyboard and swipe only; no on-screen direction buttons. */
+#game #screen .arrows { display: none !important; }
+#game #screen .board { left: 50%; transform: translateX(-50%); width: 86.5574cqw; height: 86.5574cqw; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); }
 #game #screen .gamecontrols { top: auto; bottom: 1.967cqw; }
-#game #screen .stats:has(span) {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: .65cqw;
-    flex-wrap: nowrap;
-    height: 4.8cqw;
-    font-size: 2.45cqw;
-}
-#game #screen .stats span { padding: .35cqw 1.1cqw; white-space: nowrap; }
-#game #screen:has(.arrows) .notice { top: 25.8cqw; }
